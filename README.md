@@ -51,7 +51,7 @@ The LED and resistor sit on the breadboard.
 - `CAD/RPS.f3z` - Fusion 360 source
 - `CAD/RPS top.step`, `CAD/RPS bottom.step`, `CAD/RPS dial.step` - STEP files
 - `CAD/Case Top.stl`, `CAD/Case Bottom.stl`, `CAD/Dial.stl` - print-ready files
-- `Code` - Arduino sketch
+- `Rock_Paper_Scissors.ino` - Arduino sketch
 
 ## Assembly
 
@@ -67,7 +67,7 @@ The LED and resistor sit on the breadboard.
 
 1. Connect the Arduino over USB and open the Arduino IDE.
 2. Select **Arduino UNO R4 Minima** as the board (install "Arduino UNO R4 Boards" from the Boards Manager if needed).
-3. Paste the contents of [`Code`](Code) into a new sketch and upload it.
+3. Open [`Rock_Paper_Scissors.ino`](Rock_Paper_Scissors.ino) and upload it.
 4. Press reset to play.
 
 ## Images
