@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" font-family="Helvetica, Arial, sans-serif">
+<rect width="1200" height="660" fill="#ffffff"/>
+<text x="600" y="42" font-size="26" font-weight="bold" text-anchor="middle" fill="#1f2328">Rock, Paper, Scissors Machine - Wiring</text>
+<rect x="50" y="80" width="310" height="470" rx="14" fill="#00728a"/>
+<text x="180" y="300" font-size="24" font-weight="bold" text-anchor="middle" fill="#ffffff">Arduino</text>
+<text x="180" y="330" font-size="24" font-weight="bold" text-anchor="middle" fill="#ffffff">UNO R4 Minima</text>
+<g fill="#111111"><rect x="300" y="130" width="60" height="40"/><rect x="300" y="230" width="60" height="40"/><rect x="300" y="360" width="60" height="40"/><rect x="300" y="420" width="60" height="40"/><rect x="300" y="480" width="60" height="40"/></g>
+<g font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle"><text x="330" y="156">D13</text><text x="330" y="256">GND</text><text x="330" y="386">D9</text><text x="330" y="446">5V</text><text x="330" y="506">GND</text></g>
+<g fill="none" stroke-width="7" stroke-linejoin="round">
+<path d="M360 150H720" stroke="#e0a800"/>
+<path d="M800 150H960V250H760" stroke="#1a7f37"/>
+<path d="M620 250H360" stroke="#1a7f37"/>
+<path d="M360 380H860" stroke="#f57c00"/>
+<path d="M360 440H860" stroke="#d1242f"/>
+<path d="M360 500H860" stroke="#111111"/>
+</g>
+<path d="M730 122H765A28 28 0 0 1 765 178H730Z" fill="#ff4d4d" stroke="#a40e26" stroke-width="3"/>
+<path d="M715 150H730M793 150H805" stroke="#777" stroke-width="5"/>
+<text x="762" y="108" font-size="19" font-weight="bold" text-anchor="middle" fill="#1f2328">5 mm LED</text>
+<text x="706" y="138" font-size="16" text-anchor="end" fill="#1f2328">long leg (+)</text>
+<text x="812" y="138" font-size="16" fill="#1f2328">short leg (-)</text>
+<rect x="620" y="232" width="140" height="36" rx="12" fill="#e8c98f" stroke="#8a6d3b" stroke-width="2"/>
+<g><rect x="645" y="232" width="10" height="36" fill="#d1242f"/><rect x="670" y="232" width="10" height="36" fill="#d1242f"/><rect x="695" y="232" width="10" height="36" fill="#7a4a1d"/><rect x="728" y="232" width="8" height="36" fill="#c9a227"/></g>
+<text x="690" y="294" font-size="18" font-weight="bold" text-anchor="middle" fill="#1f2328">220 ohm resistor</text>
+<rect x="860" y="350" width="290" height="180" rx="12" fill="#1f6feb"/>
+<text x="1055" y="436" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">SG90</text><text x="1055" y="462" font-size="22" font-weight="bold" text-anchor="middle" fill="#ffffff">servo</text>
+<g font-size="17" fill="#ffffff"><text x="874" y="386">signal</text><text x="874" y="446">VCC</text><text x="874" y="506">GND</text></g>
+<g font-size="16" fill="#1f2328"><text x="400" y="140">yellow</text><text x="400" y="240">green</text><text x="400" y="370">orange</text><text x="400" y="430">red</text><text x="400" y="490">black</text></g>
+<text x="50" y="592" font-size="17" fill="#1f2328">The LED and resistor sit on the breadboard. The servo cable itself is orange (signal), red (VCC) and brown (GND).</text>
+<text x="50" y="620" font-size="17" fill="#1f2328">Both GND wires can go to any GND pin on the Arduino.</text>
+</svg>
