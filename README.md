@@ -34,38 +34,17 @@ Tool used: Bambu Lab A1 mini ([link](https://bambulab.com/en-us/a1-mini)). The B
 
 ## Wiring
 
-| From | To | Suggested wire color |
-|------|----|----------------------|
-| Servo signal (orange) | Arduino D9 | Orange |
-| Servo VCC (red) | Arduino 5V | Red |
-| Servo GND (brown) | Arduino GND | Black |
-| Arduino D13 | 220 Ω resistor, then LED anode (long leg) | Yellow |
-| LED cathode (short leg) | Arduino GND | Black |
+![Wiring diagram](images/wiring-diagram.svg)
 
-```mermaid
-flowchart LR
-    subgraph Arduino["Arduino UNO R4 Minima"]
-        D9[D9]
-        V5[5V]
-        G1[GND]
-        D13[D13]
-        G2[GND]
-    end
-    subgraph Servo["SG90 Servo"]
-        S[Signal]
-        SV[VCC]
-        SG[GND]
-    end
-    D9 -->|orange| S
-    V5 -->|red| SV
-    G1 -->|black| SG
-    D13 -->|yellow| R[220 ohm resistor] --> LA[LED anode]
-    LC[LED cathode] -->|black| G2
-```
+| From | To | Wire color |
+|------|----|------------|
+| Arduino D9 | Servo signal (orange) | Orange |
+| Arduino 5V | Servo VCC (red) | Red |
+| Arduino GND | Servo GND (brown) | Black |
+| Arduino D13 | LED long leg (+) | Yellow |
+| LED short leg (-) | 220 Ω resistor, then Arduino GND | Green |
 
-My original Tinkercad diagram is below. It shows an UNO R3, but the R4 Minima uses the same pin numbers.
-
-<img width="944" height="637" alt="Wiring diagram" src="https://github.com/user-attachments/assets/7aee3874-ead6-4602-91ff-02ccdb2a062e" />
+The LED and resistor sit on the breadboard.
 
 ## Files
 
